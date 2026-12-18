@@ -6,7 +6,7 @@
 
 Best of all, it is free and open source, so anyone can use it, learn from it, or make it their own.
 
-![NorthernLive live screen](docs/screenshots/01-live.png)
+![NorthernLive live screen](docs/screenshots/01-live.jpg)
 
 ---
 
